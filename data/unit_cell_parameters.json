@@ -1,0 +1,83 @@
+{
+    "parameters": [
+        {
+            "descr": "Ring 1 (outer) radius [um]",
+            "expr": "12",
+            "name": "r1",
+            "value": "12"
+        },
+        {
+            "descr": "Ring 2 (middle) radius [um]",
+            "expr": "8",
+            "name": "r2",
+            "value": "8"
+        },
+        {
+            "descr": "Ring 3 (inner) radius [um]",
+            "expr": "4",
+            "name": "r3",
+            "value": "4"
+        },
+        {
+            "descr": "Metasurface unit-cell period [um]",
+            "expr": "30",
+            "name": "p",
+            "value": "30"
+        },
+        {
+            "descr": "VO2 ring width [um]",
+            "expr": "3",
+            "name": "w",
+            "value": "3"
+        },
+        {
+            "descr": "SiO2 spacer thickness [um]",
+            "expr": "9",
+            "name": "h",
+            "value": "9"
+        },
+        {
+            "descr": "VO2 layer thickness [um]",
+            "expr": "0.2",
+            "name": "t_VO2",
+            "value": "0.2"
+        },
+        {
+            "descr": "Gold layer thickness [um]",
+            "expr": "2",
+            "name": "t_Au",
+            "value": "2"
+        },
+        {
+            "descr": "VO2 conductivity [S/m]",
+            "expr": "2e5",
+            "name": "sg",
+            "value": "2e5"
+        },
+        {
+            "descr": "Drude model reference conductivity [S/m]",
+            "expr": "3e5",
+            "name": "sg0",
+            "value": "3e5"
+        },
+        {
+            "descr": "Drude model reference plasma frequency [rad/s]",
+            "expr": "1.4e15",
+            "name": "wp0",
+            "value": "1.4e15"
+        },
+        {
+            "descr": "VO2 Drude-model plasma frequency [rad/s]",
+            "expr": "(sg*(wp0^2)/sg0)^0.5",
+            "name": "wp",
+            "value": "1.14309521329882e+15"
+        },
+        {
+            "descr": "VO2 Drude-model collision frequency [rad/s]",
+            "expr": "5.75e13",
+            "name": "gm",
+            "value": "5.75e13"
+        }
+    ],
+    "version": 1
+}
